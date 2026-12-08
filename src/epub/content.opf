@@ -31,15 +31,15 @@
 		<dc:title id="title">Mr. Incoul’s Misadventure</dc:title>
 		<meta property="file-as" refines="#title">Mr. Incoul’s Misadventure</meta>
 		<dc:subject id="subject-1">Triangles (Interpersonal relations)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Rich people--Fiction</dc:subject>
-		<dc:subject id="subject-3">Man-woman relationships--Fiction</dc:subject>
-		<dc:subject id="subject-4">Husband and wife--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008112615</meta>
+		<dc:subject id="subject-2">Rich people--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008110355</meta>
+		<dc:subject id="subject-3">Man-woman relationships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008107175</meta>
+		<dc:subject id="subject-4">Husband and wife--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2009126689</meta>
 		<meta property="schema:genre">Fiction</meta>
